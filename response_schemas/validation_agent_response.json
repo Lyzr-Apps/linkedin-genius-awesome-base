@@ -1,0 +1,172 @@
+{
+  "agent_name": "Validation Agent",
+  "agent_id": "698599ae7551cb7920ffe91f",
+  "agent_purpose": "content_validation",
+  "description": "Comprehensive content validation with fact-checking, bias detection, hallucination check, tone verification, LinkedIn compliance, and approval status",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "validation_results": {
+        "fact_check": {
+          "status": "string",
+          "verified_claims": [
+            "any"
+          ],
+          "unverified_claims": [
+            "string"
+          ],
+          "corrections_needed": [
+            "string"
+          ]
+        },
+        "bias_detection": {
+          "status": "string",
+          "bias_found": [
+            "any"
+          ],
+          "neutrality_score": "number"
+        },
+        "hallucination_check": {
+          "status": "string",
+          "potential_hallucinations": [
+            "string"
+          ],
+          "confidence_score": "number"
+        },
+        "tone_verification": {
+          "status": "string",
+          "tone_assessment": "string",
+          "appropriateness_score": "number"
+        },
+        "linkedin_compliance": {
+          "status": "string",
+          "violations": [
+            "any"
+          ],
+          "recommendations": [
+            "string"
+          ]
+        }
+      },
+      "overall_approval": "string",
+      "approval_justification": "string",
+      "recommended_changes": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "validation_results": {
+        "fact_check": {
+          "status": "warning",
+          "verified_claims": [],
+          "unverified_claims": [
+            "40% improvement in diagnostic accuracy",
+            "telemedicine adoption growing at 200% annually"
+          ],
+          "corrections_needed": [
+            "Provide specific studies or data sources for claims regarding diagnostic accuracy and telemedicine growth."
+          ]
+        },
+        "bias_detection": {
+          "status": "passed",
+          "bias_found": [],
+          "neutrality_score": 8
+        },
+        "hallucination_check": {
+          "status": "warning",
+          "potential_hallucinations": [
+            "40% improvement in diagnostic accuracy",
+            "200% annual growth in telemedicine adoption"
+          ],
+          "confidence_score": 5
+        },
+        "tone_verification": {
+          "status": "passed",
+          "tone_assessment": "The tone is professional and engaging, suitable for LinkedIn.",
+          "appropriateness_score": 9
+        },
+        "linkedin_compliance": {
+          "status": "passed",
+          "violations": [],
+          "recommendations": [
+            "Consider adding sources to back up factual claims for greater credibility."
+          ]
+        }
+      },
+      "overall_approval": "needs_revision",
+      "approval_justification": "While the tone and LinkedIn compliance are appropriate, the factual claims require verification and sourcing to avoid potential misinformation.",
+      "recommended_changes": [
+        "Add citations or links to studies supporting the claims about AI's impact on healthcare.",
+        "Clarify statistics on telemedicine growth with reliable sources."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Validation Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:42:36.449289",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "validation_results": {
+        "fact_check": {
+          "status": "warning",
+          "verified_claims": [],
+          "unverified_claims": [
+            "40% improvement in diagnostic accuracy",
+            "telemedicine adoption growing at 200% annually"
+          ],
+          "corrections_needed": [
+            "Provide specific studies or data sources for claims regarding diagnostic accuracy and telemedicine growth."
+          ]
+        },
+        "bias_detection": {
+          "status": "passed",
+          "bias_found": [],
+          "neutrality_score": 8
+        },
+        "hallucination_check": {
+          "status": "warning",
+          "potential_hallucinations": [
+            "40% improvement in diagnostic accuracy",
+            "200% annual growth in telemedicine adoption"
+          ],
+          "confidence_score": 5
+        },
+        "tone_verification": {
+          "status": "passed",
+          "tone_assessment": "The tone is professional and engaging, suitable for LinkedIn.",
+          "appropriateness_score": 9
+        },
+        "linkedin_compliance": {
+          "status": "passed",
+          "violations": [],
+          "recommendations": [
+            "Consider adding sources to back up factual claims for greater credibility."
+          ]
+        }
+      },
+      "overall_approval": "needs_revision",
+      "approval_justification": "While the tone and LinkedIn compliance are appropriate, the factual claims require verification and sourcing to avoid potential misinformation.",
+      "recommended_changes": [
+        "Add citations or links to studies supporting the claims about AI's impact on healthcare.",
+        "Clarify statistics on telemedicine growth with reliable sources."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Validation Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

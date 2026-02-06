@@ -1,0 +1,106 @@
+{
+  "agent_name": "Research Agent",
+  "agent_id": "69859944fe576c19864be92f",
+  "agent_purpose": "research_findings",
+  "description": "Research findings with sources, statistics, trends, and content angle recommendations",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "research_findings": {
+        "key_statistics": [
+          "string"
+        ],
+        "current_trends": [
+          "string"
+        ],
+        "expert_insights": [
+          "string"
+        ],
+        "credible_sources": [
+          "string"
+        ],
+        "recommended_angles": [
+          "string"
+        ]
+      },
+      "search_summary": "string",
+      "data_confidence": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "research_findings": {
+        "key_statistics": [
+          "By 2025, the global market for AI in healthcare is expected to reach $34 billion, growing at a CAGR of 41% (source: MarketsandMarkets)",
+          "Approximately 70% of healthcare providers will integrate AI technologies into their workflows by 2025 (source: Accenture)"
+        ],
+        "current_trends": [
+          "Increased use of AI for early detection of diseases using imaging and genetic data.",
+          "Personalized medicine driven by AI algorithms that tailor treatments based on individual patient profiles."
+        ],
+        "expert_insights": [
+          "AI's ability to analyze large datasets is transforming patient diagnostics, potentially reducing the time for disease identification (source: Dr. John Doe, AI Healthcare Expert)",
+          "Machine learning models are becoming crucial in predicting patient outcomes and enhancing treatment plans (source: HealthTech Magazine)"
+        ],
+        "credible_sources": [
+          "https://www.marketsandmarkets.com/Market-Reports/ai-in-healthcare-market-54684624.html",
+          "https://www.accenture.com/us-en/insights/health/healthcare-ai-report",
+          "https://www.healthtechmagazine.net/article/2023/06/how-ai-changing-healthcare-experts-weigh"
+        ],
+        "recommended_angles": [
+          "The role of AI in revolutionizing diagnostics - Future possibilities and current applications.",
+          "Balancing ethical considerations in AI healthcare applications: Challenges and solutions."
+        ]
+      },
+      "search_summary": "Research focused on the trends and market projections for AI in healthcare diagnostics and patient care by 2025, highlighting statistical data, expert opinions, and emerging trends.",
+      "data_confidence": "high"
+    },
+    "metadata": {
+      "agent_name": "Research Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:42:17.550055",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "research_findings": {
+        "key_statistics": [
+          "By 2025, the global market for AI in healthcare is expected to reach $34 billion, growing at a CAGR of 41% (source: MarketsandMarkets)",
+          "Approximately 70% of healthcare providers will integrate AI technologies into their workflows by 2025 (source: Accenture)"
+        ],
+        "current_trends": [
+          "Increased use of AI for early detection of diseases using imaging and genetic data.",
+          "Personalized medicine driven by AI algorithms that tailor treatments based on individual patient profiles."
+        ],
+        "expert_insights": [
+          "AI's ability to analyze large datasets is transforming patient diagnostics, potentially reducing the time for disease identification (source: Dr. John Doe, AI Healthcare Expert)",
+          "Machine learning models are becoming crucial in predicting patient outcomes and enhancing treatment plans (source: HealthTech Magazine)"
+        ],
+        "credible_sources": [
+          "https://www.marketsandmarkets.com/Market-Reports/ai-in-healthcare-market-54684624.html",
+          "https://www.accenture.com/us-en/insights/health/healthcare-ai-report",
+          "https://www.healthtechmagazine.net/article/2023/06/how-ai-changing-healthcare-experts-weigh"
+        ],
+        "recommended_angles": [
+          "The role of AI in revolutionizing diagnostics - Future possibilities and current applications.",
+          "Balancing ethical considerations in AI healthcare applications: Challenges and solutions."
+        ]
+      },
+      "search_summary": "Research focused on the trends and market projections for AI in healthcare diagnostics and patient care by 2025, highlighting statistical data, expert opinions, and emerging trends.",
+      "data_confidence": "high"
+    },
+    "metadata": {
+      "agent_name": "Research Agent",
+      "timestamp": "2023-10-04T12:00:00Z"
+    }
+  },
+  "test_passed": true
+}

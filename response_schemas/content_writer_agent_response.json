@@ -1,0 +1,86 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_id": "69859991a791e6e318b8df9f",
+  "agent_purpose": "content_creation",
+  "description": "LinkedIn content with title, body, hook analysis, key messages, style adherence notes, and engagement elements",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "content_type": "string",
+      "title": "string",
+      "body": "string",
+      "hook_analysis": "string",
+      "key_messages": [
+        "string"
+      ],
+      "style_adherence": "string",
+      "engagement_elements": [
+        "string"
+      ],
+      "word_count": "number",
+      "estimated_read_time": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "content_type": "post",
+      "title": "Navigating the AI Revolution in Healthcare",
+      "body": "Having been in the healthcare field for over a decade, I've witnessed firsthand how technology reshapes the way we care for patients. But nothing compares to the recent leaps we\u2019re seeing with AI.\n\nDid you know AI diagnostics are now improving accuracy by 40%? This isn't just a number; it\u2019s real lives being impacted positively. Just the other day, a colleague shared a story about catching a diagnosis that might have been missed \u2013 all thanks to AI-enhanced imaging.\n\nThen there's telemedicine. It's fascinating to watch as its adoption rates skyrocket by 200% annually. Remember the days when seeing a doctor meant a fixed appointment and a long wait? Those days might soon be behind us. Last month, I was able to conduct several consultations virtually, saving everyone involved both time and hassle.\n\nWhat's even more exciting is the realm of personalized treatment plans powered by machine learning. Each patient's journey is unique, and now, healthcare can truly reflect that individuality in its care approach.\n\nWith all these advancements, I often ponder: How will we ensure equitable access to such technology-driven healthcare innovations for everyone? What do you think the key challenges will be as we move forward? \n\n#AI #HealthcareInnovation #FutureOfHealthcare",
+      "hook_analysis": "The opening leverages personal experience to establish credibility and immediately relates the topic to tangible improvements in healthcare.",
+      "key_messages": [
+        "AI diagnostics enhancing accuracy by 40%",
+        "Telemedicine growing rapidly at 200% annually",
+        "Machine learning enabling personalized treatment plans"
+      ],
+      "style_adherence": "The post maintains a professional yet conversational tone, integrating personal anecdotes and statistics, with a compelling and thoughtful question to engage readers.",
+      "engagement_elements": [
+        "Personal anecdotes",
+        "Statistical insights",
+        "Thought-provoking questions",
+        "Industry-specific hashtags"
+      ],
+      "word_count": 240,
+      "estimated_read_time": "1 minute"
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2023-10-06T14:30:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:38:31.131506",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "content_type": "post",
+      "title": "Navigating the AI Revolution in Healthcare",
+      "body": "Having been in the healthcare field for over a decade, I've witnessed firsthand how technology reshapes the way we care for patients. But nothing compares to the recent leaps we\u2019re seeing with AI.\n\nDid you know AI diagnostics are now improving accuracy by 40%? This isn't just a number; it\u2019s real lives being impacted positively. Just the other day, a colleague shared a story about catching a diagnosis that might have been missed \u2013 all thanks to AI-enhanced imaging.\n\nThen there's telemedicine. It's fascinating to watch as its adoption rates skyrocket by 200% annually. Remember the days when seeing a doctor meant a fixed appointment and a long wait? Those days might soon be behind us. Last month, I was able to conduct several consultations virtually, saving everyone involved both time and hassle.\n\nWhat's even more exciting is the realm of personalized treatment plans powered by machine learning. Each patient's journey is unique, and now, healthcare can truly reflect that individuality in its care approach.\n\nWith all these advancements, I often ponder: How will we ensure equitable access to such technology-driven healthcare innovations for everyone? What do you think the key challenges will be as we move forward? \n\n#AI #HealthcareInnovation #FutureOfHealthcare",
+      "hook_analysis": "The opening leverages personal experience to establish credibility and immediately relates the topic to tangible improvements in healthcare.",
+      "key_messages": [
+        "AI diagnostics enhancing accuracy by 40%",
+        "Telemedicine growing rapidly at 200% annually",
+        "Machine learning enabling personalized treatment plans"
+      ],
+      "style_adherence": "The post maintains a professional yet conversational tone, integrating personal anecdotes and statistics, with a compelling and thoughtful question to engage readers.",
+      "engagement_elements": [
+        "Personal anecdotes",
+        "Statistical insights",
+        "Thought-provoking questions",
+        "Industry-specific hashtags"
+      ],
+      "word_count": 240,
+      "estimated_read_time": "1 minute"
+    },
+    "metadata": {
+      "agent_name": "Content Writer Agent",
+      "timestamp": "2023-10-06T14:30:00Z"
+    }
+  },
+  "test_passed": true
+}

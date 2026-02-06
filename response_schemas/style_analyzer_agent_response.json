@@ -1,0 +1,173 @@
+{
+  "agent_name": "Style Analyzer Agent",
+  "agent_id": "6985995bfe576c19864be936",
+  "agent_purpose": "style_analysis",
+  "description": "Writing style analysis with tone, vocabulary, structure, formatting preferences, and comprehensive style guide",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "tone_profile": {
+        "primary_tone": "string",
+        "secondary_tones": [
+          "string"
+        ],
+        "formality_level": "string"
+      },
+      "vocabulary_patterns": {
+        "common_phrases": [
+          "string"
+        ],
+        "power_words": [
+          "string"
+        ],
+        "avoided_terms": [
+          "any"
+        ]
+      },
+      "structure_analysis": {
+        "avg_post_length": "string",
+        "paragraph_style": "string",
+        "opening_hooks": [
+          "string"
+        ],
+        "closing_patterns": [
+          "string"
+        ]
+      },
+      "formatting_preferences": {
+        "emoji_usage": "string",
+        "hashtag_strategy": "string",
+        "line_breaks": "string",
+        "bullet_points": "boolean"
+      },
+      "storytelling_elements": [
+        "string"
+      ],
+      "engagement_tactics": [
+        "string"
+      ],
+      "style_guide_summary": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "posts_analyzed": "number"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "tone_profile": {
+        "primary_tone": "excited",
+        "secondary_tones": [
+          "informative",
+          "motivational"
+        ],
+        "formality_level": "5 (moderately formal)"
+      },
+      "vocabulary_patterns": {
+        "common_phrases": [
+          "excited to share",
+          "hard work",
+          "key learning"
+        ],
+        "power_words": [
+          "AI-powered",
+          "incredible",
+          "early adopters"
+        ],
+        "avoided_terms": []
+      },
+      "structure_analysis": {
+        "avg_post_length": "short",
+        "paragraph_style": "single block",
+        "opening_hooks": [
+          "Excited to share"
+        ],
+        "closing_patterns": [
+          "What's your biggest product launch lesson?"
+        ]
+      },
+      "formatting_preferences": {
+        "emoji_usage": "low (none used)",
+        "hashtag_strategy": "used to denote topics and industries",
+        "line_breaks": "none",
+        "bullet_points": false
+      },
+      "storytelling_elements": [
+        "personal achievement",
+        "journey from effort to success"
+      ],
+      "engagement_tactics": [
+        "asking a question",
+        "calling for user interaction"
+      ],
+      "style_guide_summary": "To replicate this style, start with an exciting announcement, mention the team effort, highlight received success, share key takeaways, and encourage engagement with a question. Use relevant hashtags to tag the post appropriately."
+    },
+    "metadata": {
+      "agent_name": "Style Analyzer Agent",
+      "timestamp": "2023-11-23T19:39:28Z",
+      "posts_analyzed": 1
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T07:38:18.681244",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "tone_profile": {
+        "primary_tone": "excited",
+        "secondary_tones": [
+          "informative",
+          "motivational"
+        ],
+        "formality_level": "5 (moderately formal)"
+      },
+      "vocabulary_patterns": {
+        "common_phrases": [
+          "excited to share",
+          "hard work",
+          "key learning"
+        ],
+        "power_words": [
+          "AI-powered",
+          "incredible",
+          "early adopters"
+        ],
+        "avoided_terms": []
+      },
+      "structure_analysis": {
+        "avg_post_length": "short",
+        "paragraph_style": "single block",
+        "opening_hooks": [
+          "Excited to share"
+        ],
+        "closing_patterns": [
+          "What's your biggest product launch lesson?"
+        ]
+      },
+      "formatting_preferences": {
+        "emoji_usage": "low (none used)",
+        "hashtag_strategy": "used to denote topics and industries",
+        "line_breaks": "none",
+        "bullet_points": false
+      },
+      "storytelling_elements": [
+        "personal achievement",
+        "journey from effort to success"
+      ],
+      "engagement_tactics": [
+        "asking a question",
+        "calling for user interaction"
+      ],
+      "style_guide_summary": "To replicate this style, start with an exciting announcement, mention the team effort, highlight received success, share key takeaways, and encourage engagement with a question. Use relevant hashtags to tag the post appropriately."
+    },
+    "metadata": {
+      "agent_name": "Style Analyzer Agent",
+      "timestamp": "2023-11-23T19:39:28Z",
+      "posts_analyzed": 1
+    }
+  },
+  "test_passed": true
+}

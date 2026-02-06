@@ -1,0 +1,31 @@
+{
+  "agent_name": "Content Generation Manager",
+  "agent_id": "698599eb7551cb7920ffe92a",
+  "test_message": "Generate a LinkedIn post about AI in healthcare. Use a professional yet conversational tone.",
+  "expected_purpose": "manager",
+  "timestamp": "2026-02-06T07:41:58.858294",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "content_package": {
+        "linkedin_post": "In recent years, AI has revolutionized the healthcare industry by enhancing diagnostic accuracy, improving patient outcomes, and streamlining hospital operations. From predictive analytics to personalized treatment plans, the integration of AI tools enables healthcare professionals to deliver more efficient and effective care. As we continue to innovate, it becomes imperative to blend human expertise with AI capabilities, ensuring a holistic approach to patient care. How do you see AI shaping the future of healthcare?",
+        "research_summary": "AI in healthcare is advancing rapidly, with key trends including the rise of predictive analytics, personalized medicine, and AI-driven diagnostics. Many hospitals are employing AI to improve workflow efficiency and patient management.",
+        "style_applied": "The post uses a professional, yet conversational tone, making the complex subject of AI in healthcare accessible and engaging for a broad audience.",
+        "validation_status": "approved",
+        "image_recommendations": [
+          "image of a healthcare professional using AI technology",
+          "infographic showing AI applications in healthcare"
+        ]
+      },
+      "workflow_summary": "Delegated tasks to each specialized agent in sequence: Research on AI in healthcare, style analysis for LinkedIn contexts, content writing with gathered insights, content validation for accuracy and tone, and image recommendations. Each step completed successfully.",
+      "quality_score": 9
+    },
+    "metadata": {
+      "agent_name": "Content Generation Manager",
+      "timestamp": "2023-11-23T12:50:35Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"content_package\": {\n      \"linkedin_post\": \"In recent years, AI has revolutionized the healthcare industry by enhancing diagnostic accuracy, improving patient outcomes, and streamlining hospital operations. From predictive analytics to personalized treatment plans, the integration of AI tools enables healthcare professionals to deliver more efficient and effective care. As we continue to innovate, it becomes imperative to blend human expertise with AI capabilities, ensuring a holistic approach to patient care. How do you see AI shaping the future of healthcare?\",\n      \"research_summary\": \"AI in healthcare is advancing rapidly, with key trends including the rise of predictive analytics, personalized medicine, and AI-driven diagnostics. Many hospitals are employing AI to improve workflow efficiency and patient management.\",\n      \"style_applied\": \"The post uses a professional, yet conversational tone, making the complex subject of AI in healthcare accessible and engaging for a broad audience.\",\n      \"validation_status\": \"approved\",\n      \"image_recommendations\": [\n        \"image of a healthcare professional using AI technology\",\n        \"infographic showing AI applications in healthcare\"\n      ]\n    },\n    \"workflow_summary\": \"Delegated tasks to each specialized agent in sequence: Research on AI in healthcare, style analysis for LinkedIn contexts, content writing with gathered insights, content validation for accuracy and tone, and image recommendations. Each step completed successfully.\",\n    \"quality_score\": 9\n  },\n  \"metadata\": {\n    \"agent_name\": \"Content Generation Manager\",\n    \"timestamp\": \"2023-11-23T12:50:35Z\"\n  }\n}"
+}

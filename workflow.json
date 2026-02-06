@@ -1,0 +1,88 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Content Request",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "content_generation_manager",
+      "type": "Agent",
+      "label": "Content Generation Manager",
+      "nodeCategory": "agent",
+      "agentId": "698599eb7551cb7920ffe92a"
+    },
+    {
+      "id": "research_agent",
+      "type": "Agent",
+      "label": "Research Agent",
+      "nodeCategory": "agent",
+      "agentId": "69859944fe576c19864be92f"
+    },
+    {
+      "id": "style_analyzer_agent",
+      "type": "Agent",
+      "label": "Style Analyzer Agent",
+      "nodeCategory": "agent",
+      "agentId": "6985995bfe576c19864be936"
+    },
+    {
+      "id": "content_writer_agent",
+      "type": "Agent",
+      "label": "Content Writer Agent",
+      "nodeCategory": "agent",
+      "agentId": "69859991a791e6e318b8df9f"
+    },
+    {
+      "id": "validation_agent",
+      "type": "Agent",
+      "label": "Validation Agent",
+      "nodeCategory": "agent",
+      "agentId": "698599ae7551cb7920ffe91f"
+    },
+    {
+      "id": "image_recommender_agent",
+      "type": "Agent",
+      "label": "Image Recommender Agent",
+      "nodeCategory": "agent",
+      "agentId": "698599c5ab4bf65a66ad08e8"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Final Content Package",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "content_generation_manager"
+    },
+    {
+      "source": "content_generation_manager",
+      "target": "research_agent"
+    },
+    {
+      "source": "content_generation_manager",
+      "target": "style_analyzer_agent"
+    },
+    {
+      "source": "content_generation_manager",
+      "target": "content_writer_agent"
+    },
+    {
+      "source": "content_generation_manager",
+      "target": "validation_agent"
+    },
+    {
+      "source": "content_generation_manager",
+      "target": "image_recommender_agent"
+    },
+    {
+      "source": "image_recommender_agent",
+      "target": "output_node"
+    }
+  ]
+}

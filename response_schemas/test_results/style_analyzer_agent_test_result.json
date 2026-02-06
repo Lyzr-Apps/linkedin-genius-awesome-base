@@ -1,0 +1,66 @@
+{
+  "agent_name": "Style Analyzer Agent",
+  "agent_id": "6985995bfe576c19864be936",
+  "test_message": "Analyze this example post: 'Excited to share that our team just launched a new feature! After months of hard work, we're finally bringing AI-powered analytics to healthcare providers. The response has been incredible - over 500 early adopters in just 2 weeks. Key learning: Listen to your users, iterate fast, and never stop improving. What's your biggest product launch lesson? #HealthTech #AI #ProductManagement'",
+  "expected_purpose": "style_analysis",
+  "timestamp": "2026-02-06T07:38:18.680655",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "tone_profile": {
+        "primary_tone": "excited",
+        "secondary_tones": [
+          "informative",
+          "motivational"
+        ],
+        "formality_level": "5 (moderately formal)"
+      },
+      "vocabulary_patterns": {
+        "common_phrases": [
+          "excited to share",
+          "hard work",
+          "key learning"
+        ],
+        "power_words": [
+          "AI-powered",
+          "incredible",
+          "early adopters"
+        ],
+        "avoided_terms": []
+      },
+      "structure_analysis": {
+        "avg_post_length": "short",
+        "paragraph_style": "single block",
+        "opening_hooks": [
+          "Excited to share"
+        ],
+        "closing_patterns": [
+          "What's your biggest product launch lesson?"
+        ]
+      },
+      "formatting_preferences": {
+        "emoji_usage": "low (none used)",
+        "hashtag_strategy": "used to denote topics and industries",
+        "line_breaks": "none",
+        "bullet_points": false
+      },
+      "storytelling_elements": [
+        "personal achievement",
+        "journey from effort to success"
+      ],
+      "engagement_tactics": [
+        "asking a question",
+        "calling for user interaction"
+      ],
+      "style_guide_summary": "To replicate this style, start with an exciting announcement, mention the team effort, highlight received success, share key takeaways, and encourage engagement with a question. Use relevant hashtags to tag the post appropriately."
+    },
+    "metadata": {
+      "agent_name": "Style Analyzer Agent",
+      "timestamp": "2023-11-23T19:39:28Z",
+      "posts_analyzed": 1
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"tone_profile\": {\n      \"primary_tone\": \"excited\",\n      \"secondary_tones\": [\"informative\", \"motivational\"],\n      \"formality_level\": \"5 (moderately formal)\"\n    },\n    \"vocabulary_patterns\": {\n      \"common_phrases\": [\"excited to share\", \"hard work\", \"key learning\"],\n      \"power_words\": [\"AI-powered\", \"incredible\", \"early adopters\"],\n      \"avoided_terms\": []\n    },\n    \"structure_analysis\": {\n      \"avg_post_length\": \"short\",\n      \"paragraph_style\": \"single block\",\n      \"opening_hooks\": [\"Excited to share\"],\n      \"closing_patterns\": [\"What's your biggest product launch lesson?\"]\n    },\n    \"formatting_preferences\": {\n      \"emoji_usage\": \"low (none used)\",\n      \"hashtag_strategy\": \"used to denote topics and industries\",\n      \"line_breaks\": \"none\",\n      \"bullet_points\": false\n    },\n    \"storytelling_elements\": [\"personal achievement\", \"journey from effort to success\"],\n    \"engagement_tactics\": [\"asking a question\", \"calling for user interaction\"],\n    \"style_guide_summary\": \"To replicate this style, start with an exciting announcement, mention the team effort, highlight received success, share key takeaways, and encourage engagement with a question. Use relevant hashtags to tag the post appropriately.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Style Analyzer Agent\",\n    \"timestamp\": \"2023-11-23T19:39:28Z\",\n    \"posts_analyzed\": 1\n  }\n}"
+}

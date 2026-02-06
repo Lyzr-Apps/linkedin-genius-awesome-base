@@ -1,0 +1,63 @@
+{
+  "agent_name": "Validation Agent",
+  "agent_id": "698599ae7551cb7920ffe91f",
+  "test_message": "Validate this content: 'AI is revolutionizing healthcare with 40% improvement in diagnostic accuracy. Recent studies show telemedicine adoption growing at 200% annually. Machine learning now enables truly personalized treatment plans tailored to individual genetic profiles. The future of medicine is here - and it's powered by artificial intelligence. What healthcare innovations excite you most?' Check for: factual accuracy, bias, hallucinations, tone authenticity, LinkedIn best practices.",
+  "expected_purpose": "validation",
+  "timestamp": "2026-02-06T07:42:36.448757",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "validation_results": {
+        "fact_check": {
+          "status": "warning",
+          "verified_claims": [],
+          "unverified_claims": [
+            "40% improvement in diagnostic accuracy",
+            "telemedicine adoption growing at 200% annually"
+          ],
+          "corrections_needed": [
+            "Provide specific studies or data sources for claims regarding diagnostic accuracy and telemedicine growth."
+          ]
+        },
+        "bias_detection": {
+          "status": "passed",
+          "bias_found": [],
+          "neutrality_score": 8
+        },
+        "hallucination_check": {
+          "status": "warning",
+          "potential_hallucinations": [
+            "40% improvement in diagnostic accuracy",
+            "200% annual growth in telemedicine adoption"
+          ],
+          "confidence_score": 5
+        },
+        "tone_verification": {
+          "status": "passed",
+          "tone_assessment": "The tone is professional and engaging, suitable for LinkedIn.",
+          "appropriateness_score": 9
+        },
+        "linkedin_compliance": {
+          "status": "passed",
+          "violations": [],
+          "recommendations": [
+            "Consider adding sources to back up factual claims for greater credibility."
+          ]
+        }
+      },
+      "overall_approval": "needs_revision",
+      "approval_justification": "While the tone and LinkedIn compliance are appropriate, the factual claims require verification and sourcing to avoid potential misinformation.",
+      "recommended_changes": [
+        "Add citations or links to studies supporting the claims about AI's impact on healthcare.",
+        "Clarify statistics on telemedicine growth with reliable sources."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Validation Agent",
+      "timestamp": "2023-10-01T12:00:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"validation_results\": {\n      \"fact_check\": {\n        \"status\": \"warning\",\n        \"verified_claims\": [],\n        \"unverified_claims\": [\"40% improvement in diagnostic accuracy\", \"telemedicine adoption growing at 200% annually\"],\n        \"corrections_needed\": [\"Provide specific studies or data sources for claims regarding diagnostic accuracy and telemedicine growth.\"]\n      },\n      \"bias_detection\": {\n        \"status\": \"passed\",\n        \"bias_found\": [],\n        \"neutrality_score\": 8\n      },\n      \"hallucination_check\": {\n        \"status\": \"warning\",\n        \"potential_hallucinations\": [\"40% improvement in diagnostic accuracy\", \"200% annual growth in telemedicine adoption\"],\n        \"confidence_score\": 5\n      },\n      \"tone_verification\": {\n        \"status\": \"passed\",\n        \"tone_assessment\": \"The tone is professional and engaging, suitable for LinkedIn.\",\n        \"appropriateness_score\": 9\n      },\n      \"linkedin_compliance\": {\n        \"status\": \"passed\",\n        \"violations\": [],\n        \"recommendations\": [\"Consider adding sources to back up factual claims for greater credibility.\"]\n      }\n    },\n    \"overall_approval\": \"needs_revision\",\n    \"approval_justification\": \"While the tone and LinkedIn compliance are appropriate, the factual claims require verification and sourcing to avoid potential misinformation.\",\n    \"recommended_changes\": [\"Add citations or links to studies supporting the claims about AI's impact on healthcare.\", \"Clarify statistics on telemedicine growth with reliable sources.\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Validation Agent\",\n    \"timestamp\": \"2023-10-01T12:00:00Z\"\n  }\n}"
+}
